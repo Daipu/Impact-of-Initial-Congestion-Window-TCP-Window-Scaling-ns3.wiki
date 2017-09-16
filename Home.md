@@ -1,0 +1,7 @@
+# This is a wiki for assignment #GP7 in CS-822
+## Weekly Progress
+### Week 1 (September 10 - 16, 2017)
+
+* Made a Github repository for this project, and added other members of group as collaborator.
+* Installed Ubuntu in our machines.
+* Cloned ns-3 in our machines and performed initial commit.
