@@ -6,7 +6,7 @@
 * Installed Ubuntu in our machines.
 * Cloned ns-3 in our machines and performed initial commit.
 
-### Week 2 (September 24-30, 2017)
+### Week 2 (September 24 - 30, 2017)
 
 * Reading Concept of Initial Congestion Window and TCP Window Scaling.
 * Reading RFC 2581 and RFC 6928 
