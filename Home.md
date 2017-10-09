@@ -10,3 +10,9 @@
 
 * Reading Concept of Initial Congestion Window and TCP Window Scaling.
 * Reading RFC 2581 and RFC 6928 
+
+### Week 3 (October 1 - 7, 2017)
+
+* Reading ns-3 documentation.
+* Understood first.cc script in examples/tutorial from ns-3 website.
+* Read documentation of few classes like NodeContainer, NetDeviceContainer, etc.
