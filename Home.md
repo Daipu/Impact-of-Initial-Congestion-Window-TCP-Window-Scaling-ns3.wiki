@@ -15,4 +15,8 @@
 
 * Reading ns-3 documentation.
 * Understood first.cc script in examples/tutorial from ns-3 website.
+
+### Week 4 (October 8 - 14, 2017)
+
+* Understanding TCP Socket implementation in ns-3.
 * Read documentation of few classes like NodeContainer, NetDeviceContainer, etc.
