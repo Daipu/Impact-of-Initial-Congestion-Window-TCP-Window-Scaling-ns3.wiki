@@ -20,3 +20,7 @@
 
 * Understanding TCP Socket implementation in ns-3.
 * Read documentation of few classes like NodeContainer, NetDeviceContainer, etc.
+
+### Week 5 (October 15 - 21, 2017)
+
+* Implemented a simple TCP code which uses OnOffApplication and PacketSink modules.
