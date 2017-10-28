@@ -24,3 +24,9 @@
 ### Week 5 (October 15 - 21, 2017)
 
 * Implemented a simple TCP code which uses OnOffApplication and PacketSink modules.
+
+### Week 6 (October 22 - 28, 2017)
+
+* Gone through and understood concept of Socket programming.
+* Read and experimented with fifth.cc from ns-3 examples.
+* Stated plotting with Gnuplot.
