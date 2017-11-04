@@ -30,3 +30,9 @@
 * Gone through and understood concept of Socket programming.
 * Read and experimented with fifth.cc from ns-3 examples.
 * Stated plotting with Gnuplot.
+
+### Week 7 (October 29 - November 4, 2017)
+
+* Setup different values of initcwnd for transmitting packets.
+* Traced congestion window size and plotted graph in gnuplot.
+* Started using BulkSendHelper to make a new source.
