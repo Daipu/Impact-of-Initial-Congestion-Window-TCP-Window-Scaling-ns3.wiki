@@ -36,3 +36,8 @@
 * Setup different values of initcwnd for transmitting packets.
 * Traced congestion window size and plotted graph in gnuplot.
 * Started using BulkSendHelper to make a new source.
+
+### Week 8 (November 5 - 11, 2017)
+
+* Introduced Dumbbell Topology in code.
+* Added command line parameters.
